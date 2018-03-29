@@ -1,7 +1,7 @@
 This section is showing how to do automatic animation.
 
 1. Create a new project and add a new block in BDD (Block definition diagram)
- 
+
 2. Add a new state diagram to the block (right click the block and select Add New -> Statechart)
  
 3. Add a new reception in the block (right click the block in browser and select Add New -> Blocks -> Reception)
@@ -42,25 +42,41 @@ This section is showing how to do automatic animation.
 19. Add code for automatic animation in the file (use text editor to open the file and add code then save it and close the file)
  
 Code:
+
 `//================================================`
+
 `// Run with animation off to create all objects`
+
 `go idle`
+
 `// Switch animation back on`
+
 `display`
+
 `System->GEN(sysevent1())`
+
 `go idle`
+
 `System->GEN(sysevent2())`
+
 `go idle`
+
 `System->GEN(sysevent3())`
+
 `//go event`
+
 `go idle`
+
 `go idle`
+
 `// Run continuously`
+
 `go`
 
+
 20. Run Rhapsody model again (click the Run button then model will be executed and all events will be automatically triggered)
- 
- 
+
+
 
 Reference:
 https://www.ibm.com/support/knowledgecenter/SSB2MU_8.2.1/com.ibm.rhp.animation.doc/topics/rhp_r_dm_animtn_scripts_cmmd_types.html
