@@ -1,0 +1,1 @@
+Work with CORBA (ACE and TAO)
