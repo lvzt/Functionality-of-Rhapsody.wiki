@@ -42,21 +42,21 @@ This section is showing how to do automatic animation.
 19. Add code for automatic animation in the file (use text editor to open the file and add code then save it and close the file)
  
 Code:
-//================================================
-// Run with animation off to create all objects
-go idle
-// Switch animation back on
-display
-System->GEN(sysevent1())
-go idle
-System->GEN(sysevent2())
-go idle
-System->GEN(sysevent3())
-//go event
-go idle
-go idle
-// Run continuously
-go
+`//================================================`
+`// Run with animation off to create all objects`
+`go idle`
+`// Switch animation back on`
+`display`
+`System->GEN(sysevent1())`
+`go idle`
+`System->GEN(sysevent2())`
+`go idle`
+`System->GEN(sysevent3())`
+`//go event`
+`go idle`
+`go idle`
+`// Run continuously`
+`go`
 
 20. Run Rhapsody model again (click the Run button then model will be executed and all events will be automatically triggered)
  
