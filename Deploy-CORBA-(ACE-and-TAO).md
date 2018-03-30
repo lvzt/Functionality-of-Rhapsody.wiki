@@ -23,17 +23,28 @@ http://download.dre.vanderbilt.edu/previous_versions/
 Explanation:
 
 `a. #define ACE_HAS_WINNT4 1`
-`If the operation system is windows XP set to 0 and if the operation system is windows 7 or above set to 1.`
+
+If the operation system is windows XP set to 0 and if the operation system is windows 7 or above set to 1.
+
 `b. #define ACE_HAS_STANDARD_CPP_LIBRARY 1`
-`Using standard Visual Studio C++ library`
+
+Using standard Visual Studio C++ library
+
 `c. #define ACE_HAS_MFC 1`
-`Using MFC library`
+
+Using MFC library
+
 `d. #define ACE_USES_STATIC_MFC 1`
-`Using static MFC library`
+
+Using static MFC library
+
 `e. #define ACE_NO_INLINE`
-`Prohibit inline function`
+
+Prohibit inline function
+
 `f. #include "ace/config-win32.h"`
-`Determine ACE is compiled on Win32 platform`
+
+Determine ACE is compiled on Win32 platform
 
 Reference:
 https://blog.csdn.net/shuiyuan2004/article/details/1621186
