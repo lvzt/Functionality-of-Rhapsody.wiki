@@ -9,8 +9,8 @@ Software environment:
 
 [Automatic animation](https://github.com/lvzt/Functionality-of-Rhapsody/wiki/Automatic-animation)
 
-[Integration with CVS](https://github.com/lvzt/Functionality-of-Rhapsody/wiki/Deploy-CORBA-(ACE-and-TAO))
+[Integration with CVS](https://github.com/lvzt/Functionality-of-Rhapsody/wiki/Integration-with-CVS)
 
-[Deploy CORBA (ACE and TAO)](https://github.com/lvzt/Functionality-of-Rhapsody/wiki/Integration-with-CVS)
+[Deploy CORBA (ACE and TAO)](https://github.com/lvzt/Functionality-of-Rhapsody/wiki/Deploy-CORBA-(ACE-and-TAO))
 
 [Work with CORBA (ACE and TAO)](https://github.com/lvzt/Functionality-of-Rhapsody/wiki/Work-with-CORBA-(ACE-and-TAO))
