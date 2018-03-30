@@ -1,7 +1,7 @@
 This section is showing how to do automatic animation.
 
 1. Create a new project and add a new block in BDD (Block definition diagram)
-![](Functionality-of-Rhapsody/image/01.png)
+![](https://github.com/lvzt/Functionality-of-Rhapsody/image/01.png)
 
 2. Add a new state diagram to the block (right click the block and select Add New -> Statechart)
 ![](Functionality-of-Rhapsody/image/02.png)
