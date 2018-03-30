@@ -41,8 +41,7 @@
 ![](https://github.com/lvzt/Functionality-of-Rhapsody/blob/master/image/90.png)
 
 13. Set the second component - policeObserver to active (right click policeObserver then select Set as Active Component)
-
-![](https://github.com/lvzt/Functionality-of-Rhapsody/blob/master/image/91.png)
+ ![](https://github.com/lvzt/Functionality-of-Rhapsody/blob/master/image/91.png)
 
 14. Compile the second component (click Code -> Generate -> DefaultConfig)
 ![](https://github.com/lvzt/Functionality-of-Rhapsody/blob/master/image/92.png)
